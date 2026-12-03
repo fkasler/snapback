@@ -11,7 +11,7 @@
   "type": "module",
   "dependencies": {
     "archiver": "^7.0.1",
-    "better-sqlite3": "^11.1.2",
+    "better-sqlite3": "^12.11.1",
     "dateformat": "^5.0.3",
     "fastify": "^4.28.1",
     "fastify-socket.io": "^5.0.0",
